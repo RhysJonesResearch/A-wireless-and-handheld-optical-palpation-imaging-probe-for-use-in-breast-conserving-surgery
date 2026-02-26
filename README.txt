@@ -7,3 +7,5 @@ To run model:
 
 You will need to characterise the relationship between disparity and distance for your own device. In this repository m and c represent the gradient and y intercept of linear fits in y = m*x+c, where y is the distance from the imaging window, and x is the disparity.
 mcWindow and mcROI are the window size and region of interest in the disparity mapping algorithm prior to processing.
+
+You will need ABAQUS and MATLAB licenses, and an installation of Python.
