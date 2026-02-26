@@ -1,0 +1,21 @@
+# -*- coding: mbcs -*-
+from part import *
+from material import *
+from section import *
+from assembly import *
+from step import *
+from interaction import *
+from load import *
+from mesh import *
+from optimization import *
+from job import *
+from sketch import *
+from visualization import *
+mdb.JobFromInputFile(activateLoadBalancing=False, atTime=None, 
+    explicitPrecision=SINGLE, getMemoryFromAnalysis=True, inputFileName=
+    'F:\\Rhys\\COP_Outputs\\230907_Inc_4_2_5mm2_10p_try_linear.inp', memory=10, 
+    memoryUnits=GIGA_BYTES, multiprocessingMode=DEFAULT, name=
+    '230907_Inc_4_2_5mm2_10p_try_linear', nodalOutputPrecision=SINGLE, numCpus=
+    4, numDomains=4, parallelizationMethodExplicit=DOMAIN, queue=None, scratch=
+    '', type=ANALYSIS, userSubroutine='', waitHours=0, waitMinutes=0)
+mdb.jobs['230907_Inc_4_2_5mm2_10p_try_linear'].submit(consistencyChecking=OFF)
